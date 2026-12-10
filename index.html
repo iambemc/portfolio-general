@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brittany Campa — Digital Communications &amp; Social Media</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1B2A4A; background: #ffffff; line-height: 1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px 64px; }
+  .badge { display: inline-block; background: #FFD60A; color: #1B2A4A; font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 999px; margin-bottom: 24px; }
+  h1 { font-size: 44px; line-height: 1.1; letter-spacing: -0.5px; }
+  .tagline { font-size: 20px; font-weight: 600; margin-top: 8px; }
+  .lede { font-size: 17px; margin-top: 16px; max-width: 720px; }
+  .contact { margin-top: 20px; font-size: 15px; }
+  .contact a { color: #1B2A4A; font-weight: 600; }
+  .chip { display: inline-block; border: 1px solid #1B2A4A; border-radius: 999px; padding: 4px 12px; margin: 4px 6px 4px 0; font-size: 14px; }
+  .chip a { text-decoration: none; }
+  section { margin-top: 48px; }
+  h2 { font-size: 24px; border-bottom: 4px solid #FFD60A; padding-bottom: 6px; margin-bottom: 20px; }
+  h3 { font-size: 19px; }
+  .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .fit div { background: #F6F8FB; border-left: 4px solid #FFD60A; padding: 14px 16px; }
+  .fit h3 { font-size: 16px; margin-bottom: 4px; }
+  .fit p { font-size: 15px; }
+  .project { border: 1px solid #D8DEE8; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+  .project h3 { font-size: 19px; }
+  .project .role { font-size: 14px; font-weight: 700; color: #5A6B8A; text-transform: uppercase; letter-spacing: 0.4px; margin: 2px 0 8px; }
+  .project p { font-size: 15px; margin-bottom: 8px; }
+  .project ul { font-size: 15px; padding-left: 20px; margin-bottom: 8px; }
+  .project a { color: #1B2A4A; font-weight: 600; }
+  .imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  .imgs img, .single-img img, .logo-wide img { width: 100%; height: auto; border: 1px solid #D8DEE8; border-radius: 8px; display: block; }
+  .single-img { max-width: 420px; margin-top: 12px; }
+  .single-img.wide { max-width: 560px; }
+  .logo-wide { margin-top: 12px; }
+  figcaption { font-size: 13px; color: #5A6B8A; margin-top: 6px; }
+  .note { font-size: 14px; color: #5A6B8A; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+  .stat { background: #F6F8FB; border-top: 4px solid #FFD60A; border-radius: 8px; padding: 16px 12px; text-align: center; }
+  .stat b { display: block; font-size: 26px; line-height: 1.1; }
+  .stat span { font-size: 13px; color: #5A6B8A; }
+  .case { border: 1px solid #D8DEE8; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+  .case h3 { font-size: 19px; }
+  .case .role { font-size: 14px; font-weight: 700; color: #5A6B8A; text-transform: uppercase; letter-spacing: 0.4px; margin: 2px 0 8px; }
+  .case p { font-size: 15px; margin-bottom: 8px; }
+  .case a { color: #1B2A4A; font-weight: 600; }
+  .case dl { font-size: 15px; }
+  .case dt { font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: #5A6B8A; margin-top: 12px; }
+  .case dd { margin-left: 0; }
+  .case dd ul { padding-left: 20px; }
+  .sys { margin-bottom: 20px; }
+  .sys h3 { font-size: 17px; margin-bottom: 4px; }
+  .sys p, .sys li { font-size: 15px; }
+  .sys ul { padding-left: 20px; }
+  .map { list-style: none; font-size: 15px; }
+  .map li { padding: 8px 0; border-bottom: 1px solid #E6EAF0; }
+  .map li:last-child { border-bottom: none; }
+  .creds { list-style: none; font-size: 16px; }
+  .creds li { padding: 8px 0; border-bottom: 1px solid #E6EAF0; }
+  .creds li:last-child { border-bottom: none; }
+  .creds strong { display: block; font-size: 16px; }
+  .creds span { font-size: 14px; color: #5A6B8A; }
+  #credentials h3 { margin: 24px 0 4px; }
+  .creds a { color: #1B2A4A; font-weight: 600; }
+  a:focus-visible { outline: 3px solid #FFD60A; outline-offset: 2px; }
+  .skip { position: absolute; left: -9999px; top: 0; background: #1B2A4A; color: #ffffff; padding: 10px 16px; font-weight: 700; z-index: 10; }
+  .skip:focus { left: 16px; top: 16px; }
+  #partnerships ul { font-size: 15px; padding-left: 20px; }
+  footer { margin-top: 56px; border-top: 4px solid #FFD60A; padding-top: 20px; font-size: 15px; }
+  footer a { color: #1B2A4A; font-weight: 600; }
+  @media (max-width: 640px) {
+    h1 { font-size: 34px; }
+    .fit { grid-template-columns: 1fr; }
+    .imgs { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="wrap">
+
+  <header>
+    <h1>Brittany Campa</h1>
+    <p class="tagline">Digital Communications &amp; Social Media &middot; Community Engagement &middot; Los Angeles</p>
+    <p class="lede">I&rsquo;m a digital communications and marketing professional with experience in social media strategy, content development, community engagement, and stakeholder relations. I develop digital content, manage social media communications, and create accessible English and Spanish materials &mdash; and I combine that digital work with hands-on experience helping schools, local government contacts, businesses, and community organizations communicate with each other. My work blends creative storytelling, audience engagement, and practical technology &mdash; including AI tools &mdash; to help organizations connect with the people they serve.</p>
+    <p class="contact">
+      <span class="chip"><a href="mailto:brittany@scanistaqr.com">brittany@scanistaqr.com</a></span>
+      <span class="chip"><a href="tel:+15629868575">(562) 986-8575</a></span>
+      <span class="chip"><a href="https://www.instagram.com/iambemc/">Instagram @iambemc</a></span>
+      <span class="chip"><a href="https://github.com/iambemc">GitHub @iambemc</a></span>
+      <span class="chip">Norwalk / Los Angeles, CA</span>
+    </p>
+  </header>
+
+  <main id="main">
+  <section id="glance">
+    <h2>At a glance &mdash; @lamptonpta</h2>
+    <div class="stats">
+      <div class="stat"><b>141,616</b><span>views in 90 days<br>Sep 6 &ndash; Dec 4, 2026</span></div>
+      <div class="stat"><b>683</b><span>total posts published</span></div>
+      <div class="stat"><b>495</b><span>followers<br>Dec 5, 2026</span></div>
+      <div class="stat"><b>+36</b><span>net followers<br>in 90 days</span></div>
+    </div>
+    <p class="note">Metrics as reported Dec 5, 2026. Views cover Sep 6 &ndash; Dec 4, 2026 (90 days). Views are total views, not unique people, and figures are the latest reported account totals &mdash; not necessarily results attributable solely to my work.</p>
+  </section>
+
+  <section id="fit">
+    <h2>Why I&rsquo;m a fit for this role</h2>
+    <div class="fit">
+      <div>
+        <h3>Social media management</h3>
+        <p>I manage @lamptonpta and @iambemc end to end &mdash; scheduling, publishing, and analytics in Meta Business Suite, with content calendars that hold across platforms.</p>
+      </div>
+      <div>
+        <h3>English and Spanish-Language Communications</h3>
+        <p>I produce English and Spanish flyers, captions, and forms for Lampton families, drafting Spanish with AI tools and verifying every translation before it goes out.</p>
+      </div>
+      <div>
+        <h3>Writing</h3>
+        <p>Captions, newsletters, talking points, and event announcements for a school community and for local businesses &mdash; clear, plain language, on deadline.</p>
+      </div>
+      <div>
+        <h3>Community &amp; local government</h3>
+        <p>Community communications and outreach at Lampton Elementary, plus two terms on the School Site Council (2024&ndash;2026), outreach to Norwalk small businesses, and coordination with city and community partners. I know how school and community communications actually work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="community-relations">
+    <h2>Community relations &amp; stakeholder engagement</h2>
+    <ul>
+      <li><strong>Community and stakeholder relations</strong> &mdash; keeping families, local businesses, and community organizations informed and involved around shared programs and events.</li>
+      <li><strong>Public-sector outreach</strong> &mdash; working with City of Norwalk contacts and other public representatives as a school-side point of contact, helping bridge communication between the school and the city &mdash; not a city employee and not speaking on the city&rsquo;s behalf.</li>
+      <li><strong>Community partnership development</strong> &mdash; identifying local partners, making the introduction, and coordinating the contribution or collaboration through the proper channel.</li>
+    </ul>
+  </section>
+
+  <section id="work">
+    <h2>Selected work</h2>
+
+    <div class="project">
+      <h3>Lampton Elementary &mdash; Community Communications &amp; Outreach</h3>
+      <p class="role">Community Communications &amp; Outreach | Lampton Elementary | Norwalk, CA | 2025&ndash;Present</p>
+      <p>Timeline: 2025&ndash;Present.</p>
+      <p>I lead community communications and outreach for Lampton Elementary (@lamptonpta) &mdash; social media, bilingual flyers, RSVP and registration forms, event promotion, sponsor coordination, and community outreach. My work is helping the school and the community around it stay in conversation: families, local businesses, community organizations, and City of Norwalk contacts.</p>
+      <p><strong>What this involves:</strong></p>
+      <ul>
+        <li>Helping bridge communication between school representatives and City of Norwalk contacts &mdash; facilitating outreach and community partnerships, and keeping both sides informed.</li>
+        <li>Coordinating with city contacts on school events, community initiatives, and opportunities for collaboration.</li>
+        <li>Building relationships with local businesses, community organizations, and public representatives to support school programs and family engagement.</li>
+        <li>Developing digital and print communications, including social media content, promotional graphics, event announcements, and bilingual materials.</li>
+        <li>Supporting community outreach and stakeholder communication that strengthens the relationship between the school and the surrounding community.</li>
+      </ul>
+      <p><strong>Built:</strong> bilingual flyer templates; Google Forms and registration workflows; event-proposal and RSVP processes; reusable promotional materials; school branding assets; digital invitations; QR-based information access; AI-assisted creative content; Developed a talking AI dolphin avatar concept for school video communications.</p>
+      <p><strong>Managed:</strong> Lampton Elementary&rsquo;s Instagram presence (@lamptonpta); school communications and promotional campaigns; English/Spanish materials; community outreach and business and sponsor relationships.</p>
+      <p><strong>Supported:</strong> school events and family engagement; nonprofit donation coordination.</p>
+      <ul>
+        <li>Trunk or Treat (completed, October 29, 2026) &mdash; event promotion, partner outreach, and recap (see case study B).</li>
+        <li>Summer school QR campaign (2025, completed) &mdash; branded school-logo QR code.</li>
+        <li>Holiday Treat Stop (Cookies and Cocoa) &mdash; upcoming, Friday, December 11, 2026, 2:30 PM: bilingual letter flyers and Instagram squares, QR-verified to the live RSVP form.</li>
+        <li>Folkl&oacute;rico Showcase &mdash; upcoming, Tuesday, December 15, 2026, 3:30 PM.</li>
+        <li>Holiday staff appreciation outreach.</li>
+        <li>Community sponsorship and donation coordination.</li>
+        <li>PTA membership campaigns.</li>
+        <li>Daily posting cadence across school events, fundraisers, and community notices.</li>
+      </ul>
+      <div class="imgs">
+        <figure>
+          <img src="https://raw.githubusercontent.com/iambemc/portfolio/main/assets/flyer-en.jpg" alt="Holiday Treat Stop flyer in English — Conchas, Cookies, and Hot Cocoa, Friday December 11, 2:30 PM">
+          <figcaption>Holiday Treat Stop flyer &mdash; English</figcaption>
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/iambemc/portfolio/main/assets/flyer-es.jpg" lang="es" alt="Holiday Treat Stop flyer in Spanish — Conchas, galletas y chocolate caliente, viernes 11 de diciembre, 2:30 PM">
+          <figcaption>Holiday Treat Stop flyer &mdash; Spanish</figcaption>
+        </figure>
+      </div>
+      <p><a href="https://www.instagram.com/lamptonpta/">@lamptonpta on Instagram</a> &middot; <a href="https://docs.google.com/forms/d/e/1FAIpQLScLEWYtHDtaVUOzjIP3adqQRlyQcCb35J198Ab_i-IJZNCQbg/viewform">Holiday Treat Stop RSVP form</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Lampton Elementary &mdash; Logo redesign &amp; visual branding</h3>
+      <p class="role">Designer &middot; Logo designed 2025</p>
+      <p>I redesigned the school&rsquo;s logo in 2025 &mdash; a dolphin mascot with the motto &ldquo;Respectful, Responsible, Safe&rdquo; and &ldquo;Lampton Elementary&rdquo; in the school&rsquo;s blue and yellow. The logo is now on the school fence and on PTA merchandise: banners, tablecloth, and shirts. One identity, used consistently across print, fence, and merch.</p>
+      <div class="imgs">
+        <figure>
+          <img src="https://raw.githubusercontent.com/iambemc/portfolio/main/assets/logo-gate.jpg" alt="Redesigned Lampton Elementary logo on the school gate banner — dolphin, Respectful Responsible Safe, Lampton Elementary">
+          <figcaption>The redesigned logo on the school gate banner</figcaption>
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/iambemc/portfolio/main/assets/logo-tablecloth.jpg" alt="Redesigned Lampton Elementary logo on the PTA event tablecloth">
+          <figcaption>The logo on PTA merchandise &mdash; event tablecloth</figcaption>
+        </figure>
+      </div>
+      <figure class="logo-wide">
+        <img src="https://raw.githubusercontent.com/iambemc/portfolio/main/assets/logo-fence-wide.jpg" alt="Redesigned Lampton Elementary logo banners along the school fence">
+        <figcaption>Logo banners along the school fence</figcaption>
+      </figure>
+      <p class="note">Designed in 2025. Installation on the school fence and merchandise applications are shown in the photographs on file.</p>
+    </div>
+  </section>
+
+  <section id="partnerships">
+    <h2>Nonprofit Partnership &amp; Community Donation Coordination</h2>
+    <p>Supported nonprofit fundraising and community partnership efforts at Lampton Elementary by coordinating contributions between the school&rsquo;s PTA, elected officials, local businesses, and community partners. Facilitated outreach, sponsorship discussions, and donation arrangements supporting student programs and school activities. All contributions were coordinated through Lampton PTA&rsquo;s nonprofit organization.</p>
+    <p>Lampton PTA owns its nonprofit tax identification number. My responsibility was coordination &mdash; identifying partners, conducting outreach, and arranging contributions &mdash; while Lampton PTA served as the nonprofit recipient.</p>
+    <h3>What this involved</h3>
+    <ul>
+      <li>Community partnership development.</li>
+      <li>Elected-official outreach.</li>
+      <li>Business sponsorship coordination.</li>
+      <li>Facilitating nonprofit donation arrangements.</li>
+      <li>Supporting student programs and school activities.</li>
+    </ul>
+    <p>A documented example of this work &mdash; the $725 combined contribution toward Folkl&oacute;rico T-shirts &mdash; is detailed in case study B below.</p>
+  </section>
+
+  <section id="cases">
+    <h2>Case studies</h2>
+
+    <div class="case">
+      <h3>Case study A &mdash; Digital Communications and Branding</h3>
+      <p class="role">Lampton Elementary community communications &middot; School logo redesign &middot; AI dolphin avatar &middot; QR campaign</p>
+      <dl>
+        <dt>The challenge</dt>
+        <dd>Centralized communications management for an elementary school community &mdash; social media, flyers, forms, and announcements in English and Spanish, across multiple channels on a daily cadence, with one visual identity that had to work everywhere from a fence banner to a phone screen.</dd>
+        <dt>My role</dt>
+        <dd>Community Communications &amp; Outreach at Lampton Elementary, 2025&ndash;Present; School Site Council Member, two terms (2024&ndash;2026). I lead the school&rsquo;s communications and outreach: content, calendar, design, and digital systems.</dd>
+        <dt>What I developed</dt>
+        <dd>Social media management for @lamptonpta; the school logo redesign (2025); bilingual flyers, captions, and forms; the talking avatar and the September 2026 AI Avatar Character campaign (separate projects); and the summer school QR campaign (2025). Full detail is in Selected work above.</dd>
+        <dt>Tools</dt>
+        <dd>Canva, Adobe Photoshop, Adobe Illustrator, BeFunky, Meta Business Suite, Instagram, QR code technology, AI-assisted creative tools (Google, ChatGPT, Grok, Copilot, Muse).</dd>
+        <dt>Documented results</dt>
+        <dd>683 total posts published; 141,616 views in 90 days (Sep 6 &ndash; Dec 4, 2026); +36 net followers in the same period. Logo redesigned in 2025 and now on the school fence and PTA merchandise. Summer school QR campaign completed in 2025. These are account-level figures for the reporting period and are not necessarily attributable solely to my individual work.</dd>
+        <dt>Supporting evidence</dt>
+        <dd>Flyer set and logo photos above; <a href="https://www.instagram.com/lamptonpta/">@lamptonpta on Instagram</a>.</dd>
+      </dl>
+    </div>
+
+    <div class="case">
+      <h3>Case study B &mdash; Community Partnerships That Support Student Opportunities</h3>
+      <p class="role">Business outreach &middot; Elected-official relationships &middot; Nonprofit donation coordination &middot; Trunk or Treat partnerships</p>
+      <dl>
+        <dt>The challenge</dt>
+        <dd>School programs and a Halloween event needed partners and funding &mdash; and the contributions had to move through the PTA&rsquo;s nonprofit organization properly, with the right people, the right paperwork, and the right follow-up.</dd>
+        <dt>My role</dt>
+        <dd>Event coordinator and communications lead. I identified partners, conducted outreach, and arranged contributions; Lampton PTA received and processed them through its nonprofit organization.</dd>
+        <dt>Documented example</dt>
+        <dd>Councilmember Tony Ayala and Councilmember Ana Valencia jointly contributed $725 toward T-shirts for Lampton Elementary&rsquo;s Folkl&oacute;rico students &mdash; recorded as one combined $725 contribution.</dd>
+        <dt>Partners and supporters</dt>
+        <dd><ul><li>Verified financial contribution: the $725 Folkl&oacute;rico contribution above &mdash; the only verified financial amount.</li><li>Elected-official participation (not a financial donation): Councilmember Rick Ramirez attended the October 29, 2026 Trunk or Treat.</li><li>Community outreach: Tracy Garcia, City Council liaison and outreach contact (not classified as a donor).</li><li>Confirmed sponsor: Cal Dental USA, Norwalk (operates as TES Dental) &mdash; dentist sponsor for Trunk or Treat 2026.</li><li>Community outreach documented through correspondence: Walmart, Stater Bros., Costco, and SEAACA. These organizations are listed as outreach contacts, not confirmed financial contributors.</li><li>Confirmed in the published recap: Alondra Library and Norwalk Public Safety (tagged in the Oct 30 recap post).</li></ul></dd>
+        <dt>Tools</dt>
+        <dd>Canva, Adobe Photoshop, Zoho Mail (email correspondence), Instagram.</dd>
+        <dt>Documented results</dt>
+        <dd>Trunk or Treat held Thursday, October 29, 2026, 3:30&ndash;6:00 PM at Lampton Elementary. The Oct 30 recap carousel is the most-liked @lamptonpta post among posts published Oct 15 &ndash; Dec 5, 2026 (the posts reviewed for this portfolio; 60 likes). A previous Trunk or Treat drew approximately 350 attendees (historical figure).</dd>
+        <dt>Supporting evidence</dt>
+        <dd><a href="https://www.instagram.com/p/DfJQCNmG3sl/">Oct 30 Trunk or Treat recap post</a> (60 likes).</dd>
+      </dl>
+    </div>
+
+    <div class="case">
+      <h3>Case study C &mdash; Digital Engagement and Communications Systems</h3>
+      <p class="role">Google Forms &middot; RSVP workflows &middot; Reusable templates &middot; QR-based access &middot; Promotional campaigns &middot; Social media performance</p>
+      <dl>
+        <dt>The challenge</dt>
+        <dd>School communications started from scratch for every event &mdash; new flyer, new form, new process, every time.</dd>
+        <dt>My role</dt>
+        <dd>I built the reusable systems: templates, forms, QR access, and consistent branding.</dd>
+        <dt>What I built</dt>
+        <dd>Reusable flyer templates; Google Forms for RSVP and event proposals; QR codes on flyers linking straight to the live form; digital invitations; AI-assisted drafting and production with human review on every piece.</dd>
+        <dt>Tools</dt>
+        <dd>Google Forms, Google Workspace, QR codes (Scanista technology &mdash; my independent business, separate from Lampton Elementary), Canva, Adobe Photoshop, Adobe Illustrator, BeFunky, AI tools (Google, ChatGPT, Grok, Copilot, Muse), Zoho Mail.</dd>
+        <dt>Documented results</dt>
+        <dd>Two reusable Google Forms in production (bilingual RSVP form; event-proposal form the PTA reuses). Holiday Treat Stop flyers QR-verified to the live RSVP form. Branded school-logo QR code campaign completed for summer school (2025).</dd>
+        <dt>Supporting evidence</dt>
+        <dd>Flyer set and logo photos above; <a href="https://docs.google.com/forms/d/e/1FAIpQLScLEWYtHDtaVUOzjIP3adqQRlyQcCb35J198Ab_i-IJZNCQbg/viewform">Holiday Treat Stop RSVP form</a>.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="sample">
+    <h2>Writing samples</h2>
+    <p class="note">Portfolio samples, prepared for this application. None was issued by or on behalf of the City of Los Angeles. Published work appears in Selected Work and Case Studies.</p>
+    <div class="case">
+      <h3>Media advisory &mdash; Holiday Treat Stop at Lampton Elementary</h3>
+      <p class="note">Sample media advisory prepared for portfolio purposes, demonstrating media-advisory format and press-facing writing. It was not issued by or on behalf of the City of Los Angeles.</p>
+      <p><strong>Contact:</strong> Brittany Campa, Community Communications &amp; Outreach, Lampton Elementary &middot; brittany@scanistaqr.com &middot; (562) 986-8575</p>
+      <p><strong>MEDIA ADVISORY</strong></p>
+      <p><strong>Lampton Elementary PTA to host Holiday Treat Stop for families on December 11</strong></p>
+      <p><strong>WHAT:</strong> Holiday Treat Stop &mdash; Conchas, Cookies, and Hot Cocoa. Lampton Elementary PTA invites families to a holiday gathering with conchas, cookies, and kid-friendly hot chocolate, while supplies last.</p>
+      <p><strong>WHEN:</strong> Friday, December 11, 2026, 2:30 p.m. until supplies last.</p>
+      <p><strong>WHERE:</strong> Lampton Elementary School, Multi-Purpose Room, Norwalk, CA.</p>
+      <p><strong>DETAILS:</strong> The event is bilingual, with English and Spanish flyers and an online RSVP form. Families are asked to RSVP in advance: <a href="https://docs.google.com/forms/d/e/1FAIpQLScLEWYtHDtaVUOzjIP3adqQRlyQcCb35J198Ab_i-IJZNCQbg/viewform">Holiday Treat Stop RSVP form</a>.</p>
+      <p><strong>About Lampton Elementary PTA:</strong> Lampton Elementary PTA supports students, families, and teachers at Lampton Elementary School in Norwalk, California, through community events, family engagement, and school programs.</p>
+    </div>
+
+    <div class="case">
+      <h3>Public-service announcement &mdash; Holiday Treat Stop (30-second read)</h3>
+      <p class="note">Sample public-service announcement prepared for portfolio purposes. It was not issued by or on behalf of the City of Los Angeles.</p>
+      <p><em>Approximate read time: 30 seconds.</em></p>
+      <p>&ldquo;It&rsquo;s the sweetest afternoon of the season at Lampton Elementary. On Friday, December 11, Lampton families are invited to the Holiday Treat Stop in the Multi-Purpose Room, starting at 2:30 &mdash; conchas, cookies, and kid-friendly hot chocolate, while supplies last. All Lampton families are welcome. Please RSVP in advance &mdash; the link is on our flyer and on Instagram at Lampton PTA. Details in English and Spanish. Lampton Elementary PTA &mdash; see you Friday.&rdquo;</p>
+      <p>RSVP: <a href="https://docs.google.com/forms/d/e/1FAIpQLScLEWYtHDtaVUOzjIP3adqQRlyQcCb35J198Ab_i-IJZNCQbg/viewform">Holiday Treat Stop RSVP form</a></p>
+    </div>
+
+    <div class="case">
+      <h3>Community event announcement &mdash; Holiday Treat Stop</h3>
+      <p class="note">Sample community event announcement prepared for portfolio purposes. It was not issued by or on behalf of the City of Los Angeles.</p>
+      <p><strong>Holiday Treat Stop at Lampton Elementary &mdash; Friday, December 11</strong></p>
+      <p>Lampton Elementary PTA invites families to the Holiday Treat Stop on Friday, December 11, 2026, from 2:30 p.m. until supplies last in the Multi-Purpose Room. Conchas, cookies, and kid-friendly hot chocolate will be served while supplies last.</p>
+      <p>The event is bilingual, with English and Spanish flyers and an online RSVP form. Families are asked to RSVP in advance: <a href="https://docs.google.com/forms/d/e/1FAIpQLScLEWYtHDtaVUOzjIP3adqQRlyQcCb35J198Ab_i-IJZNCQbg/viewform">Holiday Treat Stop RSVP form</a>.</p>
+      <p><strong>Contact:</strong> Brittany Campa, Community Communications &amp; Outreach, Lampton Elementary &middot; brittany@scanistaqr.com &middot; (562) 986-8575</p>
+    </div>
+  </section>
+
+  <section id="readiness">
+    <h2>Municipal communications readiness</h2>
+    <p>Through my communications leadership at Lampton Elementary, I&rsquo;ve developed practical experience that transfers to municipal communications: public-facing messaging, digital engagement, bilingual information, stakeholder coordination, event promotion, and time-sensitive content delivery. While school communications and municipal public information have different responsibilities, both require accuracy, accessibility, audience awareness, and clear communication. The same functions &mdash; advisories, content calendars, event coordination, rapid response &mdash; are the ones this portfolio demonstrates; the setting is school and community communications, not a municipal office.</p>
+    <ul class="map">
+      <li><strong>Public-facing communications</strong> &mdash; daily public posts, announcements, and replies for a school community (@lamptonpta).</li>
+      <li><strong>Digital and social media management</strong> &mdash; content calendars, scheduling, and analytics in Meta Business Suite.</li>
+      <li><strong>Community and constituent engagement</strong> &mdash; Experience engaging families and residents through school and community events, coordinating outreach, and communicating information to diverse audiences. These skills transfer to constituent-facing communications in a council office.</li>
+      <li><strong>Stakeholder and government relations</strong> &mdash; email correspondence with city and community contacts, including Tracy Garcia (City Council liaison), Karen (Chamber of Commerce), Brenda Cabrera Gonzalez (NLMUSD), and Councilmember Ana Valencia; plus local businesses and organizations on school events.</li>
+      <li><strong>English and Spanish-language content development using translation assistance and personal verification</strong> &mdash; English/Spanish materials for Lampton families.</li>
+      <li><strong>Visual branding and content production</strong> &mdash; Canva, Photoshop, Illustrator, short-form video, AI-assisted production.</li>
+      <li><strong>Event marketing</strong> &mdash; Trunk or Treat, summer school QR campaign, and PTA membership campaigns (completed); Holiday Treat Stop (Cookies and Cocoa) and Folkl&oacute;rico Showcase (upcoming, December 2026).</li>
+      <li><strong>Time-sensitive communications</strong> &mdash; same-day flyers, announcements, and daily publishing under tight deadlines.</li>
+    </ul>
+  </section>
+
+  <section id="advantage">
+    <h2>The advantage I bring</h2>
+    <h3>Scanista &mdash; Founder &middot; 2024&ndash;Present</h3>
+    <p>Scanista is my own digital marketing and AI automation business for local businesses &mdash; an independent business, separate from my Lampton Elementary role. The systems I build for clients are the same systems behind the communications work above, and that is the advantage I bring to a communications role.</p>
+    <ul>
+      <li>Branded QR codes and the <a href="https://astounding-longma-3123a3.netlify.app/">AI QR Code Brain generator</a> &mdash; one scan from a flyer or a counter card to the right form or page.</li>
+      <li><a href="https://iambemc.github.io/ClientIntakeForm/">Client intake</a> with automated follow-up, and DM funnels for handouts and bookings.</li>
+      <li>Local-business outreach across Norwalk &mdash; QR systems, Google Business Profiles, and holiday campaigns for shops.</li>
+    </ul>
+    <p>Video sample: a 30-second teaching reel I produced for my December series &mdash; <a href="https://www.instagram.com/reel/DgioATHPbRc/">watch on Instagram</a>.</p>
+    <p>That is the same thinking a council office needs: a flyer for a community meeting that links to the agenda, a post about a service that links to the form, an event that ends with a follow-up instead of a dead end.</p>
+  </section>
+
+  <section id="additional">
+    <h2>Additional work</h2>
+
+    <div class="project">
+      <h3>Debbie &mdash; AI avatar video series</h3>
+      <p class="role">Creator &middot; TikTok @debbiemenopause</p>
+      <p>A short-form video series on menopause wellness topics, built around an AI avatar I create, script, produce, and review. A content production project &mdash; general wellness topics, not medical advice.</p>
+      <div class="single-img">
+        <img src="https://raw.githubusercontent.com/iambemc/portfolio/main/assets/debbie.jpg" alt="Debbie, the AI avatar host — silver-gray hair, black tank, green kitchen">
+        <figcaption>Debbie &mdash; the series host, in her green kitchen set</figcaption>
+      </div>
+      <p><a href="https://www.tiktok.com/@debbiemenopause">@debbiemenopause on TikTok</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Think in Code &mdash; Founder, Facebook community</h3>
+      <p class="role">Founder &middot; 2025&ndash;present</p>
+      <p>A public Facebook group for creators and entrepreneurs learning AI tools and automations &mdash; 90 members. I set the tone, post the teaching content, and keep it a place where people share real work, not hype.</p>
+      <p><a href="https://www.facebook.com/groups/1253622166435337/">Think in Code on Facebook</a></p>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <h2>Certifications</h2>
+    <ul class="creds">
+      <li><strong style="display: inline;">Google AI Essentials</strong> &mdash; <span>Google | Certificate</span></li>
+      <li><strong style="display: inline;">Google Prompting Essentials</strong> &mdash; <span>Google | Certificate</span></li>
+    </ul>
+    <h3>Professional affiliations</h3>
+    <ul class="creds">
+      <li><strong>Google Developer Program</strong><span><a href="https://me.developers.google.com/u/iambemc">Google Developer Program &mdash; Member Profile</a></span></li>
+      <li><strong>GDG Los Angeles</strong><span>Member</span></li>
+    </ul>
+  </section>
+  </main>
+
+  <footer>
+    <p><strong>Let&rsquo;s talk.</strong> I&rsquo;m open to full-time communications roles in Los Angeles.</p>
+    <p><a href="mailto:brittany@scanistaqr.com">brittany@scanistaqr.com</a> &middot; <a href="tel:+15629868575">(562) 986-8575</a> &middot; <a href="https://www.instagram.com/iambemc/">Instagram @iambemc</a> &middot; <a href="https://github.com/iambemc">GitHub @iambemc</a></p>
+    <p style="margin-top:12px; font-size:13px; color:#5A6B8A;">Brittany Campa &middot; Norwalk / Los Angeles, CA &middot; 2026</p>
+  </footer>
+
+</div>
+</body>
+</html>
